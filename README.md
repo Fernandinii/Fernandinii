@@ -1,4 +1,4 @@
-#  Hola, soy Diego Domínguez
+#  Hola, soy Fernando Domínguez
 
 ### Desarrollador en formación | Ingeniería en TIC
 
